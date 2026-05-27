@@ -1,5 +1,8 @@
+capable-vista-452617-u6-0783e8d8fbe7.json
 .env
 .terraform/
 .terraform.lock.hcl
 *.tfstate
 *.backup
+env/
+node_modules/
